@@ -1,0 +1,27 @@
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#0b1220"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Dorpsgarage Racer"><title>Dorpsgarage Racer v1.0</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="stylesheet" href="style.css"></head><body><main id="app"><canvas id="game"></canvas><section id="startScreen" class="panel branded-panel">
+      <p class="version">VERSIE 1.0</p>
+      <img class="brand-logo brand-logo-large" src="assets/dorpsgarage-logo-large.png" alt="Dorpsgarage">
+      <h1>Dorpsgarage Racer</h1>
+      <button id="startBtn" class="primary start-tap">Tik om te starten</button>
+      <button id="soundBtn" class="secondary">Geluid: aan</button>
+      <p class="small">Tik links of rechts om één rijstrook te wisselen. Op pc werken de pijltjestoetsen.</p>
+    </section><section id="gameOverScreen" class="panel branded-panel hidden">
+      <img class="brand-logo brand-logo-large gameover-logo" src="assets/dorpsgarage-logo-large.png" alt="Dorpsgarage">
+      <h2>Game over</h2>
+      <p id="finalScore"></p>
+      <p id="finalCoins"></p>
+      <p id="bestScore"></p>
+      <button id="restartBtn" class="primary">Tik om opnieuw te spelen</button>
+    </section><header id="hud" class="hidden">
+      <div class="hud-brand">
+        <img class="hud-logo" src="assets/dorpsgarage-logo.png" alt="">
+        <div class="hud-score">
+          <span id="score">Score 0</span>
+          <span id="coins">🪙 0</span>
+        </div>
+      </div>
+      <div class="hud-status">
+        <span id="lives">❤️❤️❤️</span>
+        <span id="power">Geen power-up</span>
+      </div>
+    </header><button id="pauseBtn" class="pause hidden">Ⅱ</button><button id="engineSoundBtn" class="engine-sound hidden" aria-label="Motorgeluid aan of uit">🚗🔊</button><section id="pauseScreen" class="panel hidden"><h2>Gepauzeerd</h2><button id="resumeBtn" class="primary">Verder spelen</button></section><div id="controls" class="hidden"><button id="leftBtn">◀</button><button id="rightBtn">▶</button></div></main><script src="game.js"></script></body></html>

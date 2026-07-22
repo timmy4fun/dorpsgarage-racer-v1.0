@@ -1,0 +1,7 @@
+DORPSGARAGE RACER CHANGELOG
+
+v1.0
+- Eerste officiële release.
+- Gebaseerd op v0.269.
+- Versienummers, manifest en PWA-cache bijgewerkt.
+- Bestaande gameplay en functies ongewijzigd gehouden.
